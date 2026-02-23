@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-24 09:04:03 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA4OjUxOjI1ICI7MzA1NA=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjA0OjAzICI7MTszMTU3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Esercizio 1: Distinguere le variabili e costatnti in una formula"/>
+            <declare name="n1, pigreco, raggio, risultato" type="Real" array="False" size=""/>
+            <assign variable="n1" expression="4/3"/>
+            <assign variable="pigreco" expression="3.141"/>
+            <output expression="&quot;Inserire un valore per il raggio&quot;" newline="True"/>
+            <input variable="raggio"/>
+            <assign variable="risultato" expression="n1*(pigreco*raggio^3)"/>
+            <output expression="&quot;Il volume della sfera &#232;: &quot; &amp; risultato" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

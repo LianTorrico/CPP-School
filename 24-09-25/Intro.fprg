@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-24 08:48:53 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA4OjA2OjE0ICI7MzA1Mg=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA4OjQ4OjUzICI7MTszMTY5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="un dato costante, un dato variabile, controllo il maggiore per la divisione ma prima si potra usare lo scambio."/>
+            <declare name="n1, n2, c" type="Integer" array="False" size=""/>
+            <declare name="s" type="Real" array="False" size=""/>
+            <assign variable="n1" expression="15"/>
+            <output expression="&quot;Inserire un valore&quot;" newline="True"/>
+            <input variable="n2"/>
+            <output expression="&quot;primo numero costante &quot; &amp; n1 &amp; &quot;secondo numero &quot; &amp; n2" newline="True"/>
+            <if expression="n1&gt;n2">
+                <then/>
+                <else>
+                    <assign variable="c" expression="n1"/>
+                    <assign variable="n1" expression="n2"/>
+                    <assign variable="n2" expression="c"/>
+                </else>
+            </if>
+            <assign variable="s" expression="n1/n2"/>
+            <output expression="&quot;divisore &quot; &amp; n1 &amp; &quot;dividendo &quot; &amp; n2 &amp; &quot; risultato della loro divisione &quot; &amp; s" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

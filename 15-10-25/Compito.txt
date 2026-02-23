@@ -1,0 +1,17 @@
+INIZIO
+Dichiara km,litri,totalekm,totalelitri: double (float 64)
+assegna totalekm=0, totalelitri=0
+Dichiara n: int
+	Scrivi: "Quanti veicoli vuoi inserire?"
+	Leggi n
+		per int i=0; i <= n; aggiungi 1 a i; Fai
+			Scrivi: "Inserire i km del veicolo n."+i+"/n"
+			Leggi km 
+			Scrivi: "Inserire i litri di carburante consumati: /n"
+			Leggi litri
+			totalekm = totalekm + km
+			totalelitri = totalelitri + litri
+		fineciclo
+	dichiara mediaconsumo= totalekm/totalelitri
+	Scrivi: "Il consumo medio di tutti i veicoli è di: "+mediaconsumo+"km/l"
+FINE

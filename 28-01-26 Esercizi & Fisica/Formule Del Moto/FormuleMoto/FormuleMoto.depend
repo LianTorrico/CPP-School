@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1770277718 source:z:\informatica\2026\28-01-26 esercizi & fisica\formule del moto\formulemoto\main.cpp
+	<iostream>
+	<math.h>
+	"Moto.h"
+	"testmoto.h"
+	"estensione.h"
+
+1770191096 z:\informatica\2026\28-01-26 esercizi & fisica\formule del moto\formulemoto\moto.h
+	<math.h>
+
+1770277959 z:\informatica\2026\28-01-26 esercizi & fisica\formule del moto\formulemoto\testmoto.h
+	<iostream>
+	<math.h>
+	"Moto.h"
+
+1770276700 z:\informatica\2026\28-01-26 esercizi & fisica\formule del moto\formulemoto\estensione.h
+	<math.h>
+	"Moto.h"
+

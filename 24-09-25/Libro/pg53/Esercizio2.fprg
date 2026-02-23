@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-24 09:18:50 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjA0OjA2ICI7MzA1Mg=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjE4OjUwICI7MjszMTY1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Data la popolazione di una citt&#224;, calcola l'incremento della sua popolazione"/>
+            <declare name="persone, incremento, popolazione2anni, anni" type="Integer" array="False" size=""/>
+            <assign variable="persone" expression="10000"/>
+            <comment text="la popolazione incrementa di 6,3% circa ogni anno"/>
+            <assign variable="popolazione2anni" expression="11260"/>
+            <output expression="&quot;Anni&quot;" newline="True"/>
+            <input variable="anni"/>
+            <assign variable="incremento" expression="persone + (anni * 630)"/>
+            <output expression="&quot;La popolazione di Citta tra &quot; &amp; anni &amp; &quot; anni raggiungera i &quot; &amp; incremento &amp; &quot; abitanti!&quot; &amp; &quot; La percentuale di incremento annuale &#232; 6,30&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

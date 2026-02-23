@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1765957609 source:z:\informatica\27-11-25\quadratosommadispari\quadratosommadispari\main.cpp
+	<iostream>
+	<math.h>
+

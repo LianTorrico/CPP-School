@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-24 09:34:05 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjI4OjMwICI7MzA1NQ=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjM0OjA1ICI7MjszMTYz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Verifica se A &#232; il quadrato di B&#13;&#10;"/>
+            <declare name="n1, n2" type="Integer" array="False" size=""/>
+            <output expression="&quot;Inserire A&quot;" newline="True"/>
+            <input variable="n1"/>
+            <output expression="&quot;Inserire B&quot;" newline="True"/>
+            <input variable="n2"/>
+            <if expression="n1=n2^2">
+                <then>
+                    <output expression="&quot;A &#232; il quadrato di B!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;A non &#232; il quadrato di B!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

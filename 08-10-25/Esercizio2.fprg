@@ -1,0 +1,90 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-08 08:52:04 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMTAtMDg7IjA4OjI5OjMwICI7MzA0OQ=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMTAtMDg7IjA4OjUyOjA0ICI7MTszMTU0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="costo" type="Real" array="False" size=""/>
+            <declare name="durata" type="String" array="False" size=""/>
+            <declare name="tipo" type="Integer" array="False" size=""/>
+            <declare name="priorita" type="String" array="False" size=""/>
+            <output expression="&quot;Inserire la durata dell'abbonamento: [S] Settimanale [M] Mensile [A] Annuale&quot;" newline="True"/>
+            <input variable="durata"/>
+            <output expression="&quot;Inserire la zona desiderata: [1] Centro [2] Periferia [3] Entrambi&quot;" newline="True"/>
+            <input variable="tipo"/>
+            <output expression="&quot;Desideri viaggiare nelle ore di punta? Y/N&quot;" newline="True"/>
+            <input variable="priorita"/>
+            <if expression="durata=&quot;S&quot;">
+                <then>
+                    <if expression="tipo=1">
+                        <then>
+                            <assign variable="costo" expression="10"/>
+                        </then>
+                        <else>
+                            <if expression="tipo=2">
+                                <then>
+                                    <assign variable="costo" expression="5"/>
+                                </then>
+                                <else>
+                                    <assign variable="costo" expression="15"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <if expression="durata=&quot;M&quot;">
+                        <then>
+                            <if expression="tipo=1">
+                                <then>
+                                    <assign variable="costo" expression="30"/>
+                                </then>
+                                <else>
+                                    <if expression="tipo=2">
+                                        <then>
+                                            <assign variable="costo" expression="20"/>
+                                        </then>
+                                        <else>
+                                            <assign variable="costo" expression="40"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </then>
+                        <else>
+                            <if expression="tipo=1">
+                                <then>
+                                    <assign variable="costo" expression="250"/>
+                                </then>
+                                <else>
+                                    <if expression="tipo=2">
+                                        <then>
+                                            <assign variable="costo" expression="150"/>
+                                        </then>
+                                        <else>
+                                            <assign variable="costo" expression="300"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <if expression="priorita=&quot;Y&quot;">
+                <then/>
+                <else>
+                    <assign variable="costo" expression="(costo/100)*80"/>
+                </else>
+            </if>
+            <output expression="&quot;Il costo del vostro abbonamento sara di: &quot; &amp; costo &amp; &quot;&#8364;&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

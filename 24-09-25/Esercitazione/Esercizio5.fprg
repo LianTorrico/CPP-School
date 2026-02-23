@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-24 09:32:35 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjI4OjMwICI7MzA1NQ=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjMyOjM1ICI7MzszMTY1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Stabilire se una persona pu&#242; votare alle elezioni"/>
+            <declare name="eta" type="Integer" array="False" size=""/>
+            <output expression="&quot;Inserire l'et&#224;&quot;" newline="True"/>
+            <input variable="eta"/>
+            <if expression="eta&gt;18">
+                <then>
+                    <output expression="&quot;Autorizzato a votare alle elezioni&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Non autorizzato a votare alle elezioni&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

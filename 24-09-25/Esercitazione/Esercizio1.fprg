@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-24 09:24:45 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjIwOjA1ICI7MzA0OQ=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjI0OjQ1ICI7MTszMTY1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Dati 2 cateti di un triangolo rettangolo, stampare area e perimetro dle triangolo stesso"/>
+            <declare name="ab, bc, area, perimetro" type="Real" array="False" size=""/>
+            <output expression="&quot;Inserire l'altezza&quot;" newline="True"/>
+            <input variable="bc"/>
+            <output expression="&quot;Inserire la base&quot;" newline="True"/>
+            <input variable="ab"/>
+            <assign variable="area" expression="(ab*bc)/2"/>
+            <assign variable="perimetro" expression="ab+bc+ (2*area)/(bc)"/>
+            <output expression="&quot;L'area del triangolo rettangolo &#232;: &quot; &amp; area &amp; &quot; Il perimetro del triangolo rettangolo &#232;: &quot; &amp; perimetro" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

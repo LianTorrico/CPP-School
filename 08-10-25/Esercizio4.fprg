@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-08 09:35:21 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMTAtMDg7IjA4OjUyOjM3ICI7MzA1Mg=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMTAtMDg7IjA5OjM1OjIxICI7MzszMTU3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="input" type="Integer" array="False" size=""/>
+            <declare name="inputn" type="Real" array="False" size=""/>
+            <declare name="risultato" type="Real" array="False" size=""/>
+            <declare name="numero" type="Integer" array="False" size=""/>
+            <assign variable="numero" expression="0"/>
+            <assign variable="risultato" expression="0"/>
+            <output expression="&quot;Quanti numeri processare&quot;" newline="True"/>
+            <input variable="input"/>
+            <while expression="input&gt;=0">
+                <assign variable="numero" expression="numero+1"/>
+                <if expression="numero%2==0">
+                    <then/>
+                    <else>
+                        <assign variable="input" expression="input-1"/>
+                    </else>
+                </if>
+                <assign variable="risultato" expression="risultato+numero"/>
+            </while>
+            <output expression="&quot;Il risultato &#232;&quot; &amp; risultato" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

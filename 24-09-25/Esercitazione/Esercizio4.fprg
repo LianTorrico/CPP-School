@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="torri.l.290108"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-24 09:31:11 "/>
+        <attribute name="created" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjI4OjMwICI7MzA1NQ=="/>
+        <attribute name="edited" value="dG9ycmkubC4yOTAxMDg7TVVMVElNLTIxOTg5OzIwMjUtMDktMjQ7IjA5OjMxOjExICI7MjszMTU3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Uguaglianza tra 2 numeri interi"/>
+            <declare name="n1, n2" type="Integer" array="False" size=""/>
+            <output expression="&quot;Inserire il primo numero&quot;" newline="True"/>
+            <input variable="n1"/>
+            <output expression="&quot;Inserire il secondo numero&quot;" newline="True"/>
+            <input variable="n2"/>
+            <if expression="n1&gt;n2">
+                <then>
+                    <output expression="n1" newline="True"/>
+                </then>
+                <else>
+                    <output expression="n2" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
